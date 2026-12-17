@@ -2,7 +2,32 @@
 <meta name="description" content="Connect n8n, Make, Zapier, GPT and Claude to automate lead intake and routing. See how Rakibul Hasan designs workflows with human review."><meta name="author" content="Rakibul Hasan">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <link rel="canonical" href="https://rakibul-hasan-portfolio-amber.vercel.app/ai-automation-expert">
-<link rel="icon" href="/favicon.ico?v=signature1" sizes="16x16 32x32 48x48 64x64"><link rel="icon" href="/favicon-96.png?v=signature1" sizes="96x96" type="image/png"><link rel="icon" href="/favicon.svg?v=signature1" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=signature1">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#f1f3f5">
+<link id="signature-icon" rel="icon" type="image/png" sizes="96x96" href="/signature-light.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=signature1">
+<script>
+(()=>{
+const root=document.documentElement,system=matchMedia('(prefers-color-scheme: dark)'),key='rakibul:theme';let button;
+function readTheme(){let saved;try{saved=localStorage.getItem(key)}catch{}return ['light','dark'].includes(saved)?saved:system.matches?'dark':'light'}
+function setTheme(mode){const dark=mode==='dark';root.dataset.theme=mode;root.style.colorScheme=mode;
+ document.querySelector('meta[name="theme-color"]').content=dark?'#101216':'#f1f3f5';
+ const fav=document.getElementById('signature-icon');fav.href='/signature-'+mode+'.png';
+ if(button){button.title=dark?'Switch to light mode':'Switch to dark mode';button.setAttribute('aria-label',button.title)}
+}
+setTheme(readTheme());system.addEventListener('change',()=>setTheme(readTheme()));
+window.addEventListener('storage',e=>{if(e.key===key)setTheme(readTheme())});
+window.addEventListener('pageshow',()=>setTheme(readTheme()));
+document.addEventListener('DOMContentLoaded',()=>{
+ button=document.querySelector('.appearance');button.hidden=false;setTheme(readTheme());
+ button.addEventListener('click',()=>{const mode=root.dataset.theme==='dark'?'light':'dark';try{if((mode==='dark')===system.matches)localStorage.removeItem(key);else localStorage.setItem(key,mode)}catch{}setTheme(mode)});
+ const trigger=document.querySelector('.site-menu');if(!trigger)return;trigger.hidden=false;const nav=trigger.closest('nav');
+ function toggle(open){nav.classList.toggle('expanded',open);trigger.setAttribute('aria-expanded',String(open));trigger.setAttribute('aria-label',open?'Close navigation':'Open navigation')}
+ trigger.addEventListener('click',()=>toggle(!nav.classList.contains('expanded')));
+ document.addEventListener('click',e=>{if(!trigger.contains(e.target))toggle(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('expanded')){toggle(false);trigger.focus()}});
+ nav.addEventListener('focusout',e=>{if(!nav.contains(e.relatedTarget))toggle(false)});
+ matchMedia('(max-width:900px)').addEventListener('change',()=>toggle(false));
+});})();
+</script>
 <meta property="og:type" content="website"><meta property="og:site_name" content="Rakibul Hasan"><meta property="og:url" content="https://rakibul-hasan-portfolio-amber.vercel.app/ai-automation-expert">
 <meta property="og:title" content="AI Automation Expert for Agencies &amp; Businesses | Rakibul Hasan"><meta property="og:description" content="Connect n8n, Make, Zapier, GPT and Claude to automate lead intake and routing. See how Rakibul Hasan designs workflows with human review."><meta property="og:image" content="https://rakibul-hasan-portfolio-amber.vercel.app/rakibul-hasan-automation.jpg?v=signature1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Rakibul Hasan, Lead Automation Engineer at GHL Prime">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="AI Automation Expert for Agencies &amp; Businesses | Rakibul Hasan"><meta name="twitter:description" content="Connect n8n, Make, Zapier, GPT and Claude to automate lead intake and routing. See how Rakibul Hasan designs workflows with human review."><meta name="twitter:image" content="https://rakibul-hasan-portfolio-amber.vercel.app/rakibul-hasan-automation.jpg?v=signature1"><meta name="twitter:image:alt" content="Rakibul Hasan at GHL Prime">
@@ -23,7 +48,24 @@ html:has(#booking-dialog[open]),body:has(#booking-dialog[open]){overflow:hidden;
 @media(max-width:680px),(max-height:520px){#booking-dialog{width:100%;height:100vh;height:100dvh;border:none;border-radius:0}#booking-dialog .booking-top{padding:calc(10px + env(safe-area-inset-top)) 14px 10px;gap:10px}#booking-dialog #booking-title{font-size:17px}#booking-dialog .booking-name{font-size:12px}#booking-dialog .booking-top img{width:34px;height:34px}}
 @media(prefers-reduced-motion:reduce){#booking-dialog[open],#booking-dialog .booking-wait:before{animation:none}}
 </style>
-</head><body><header><a class="identity" href="/"><img src="/signature.svg" width="40" height="40" alt="">Rakibul Hasan</a><a class="book" href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" data-booking aria-haspopup="dialog" aria-controls="booking-dialog">Book Now</a></header>
+<style id="device-styles">
+.appearance,.site-menu{border:1px solid #15192222;background:#fff9;color:#17191d;border-radius:50%;width:42px;height:42px;flex:none;align-items:center;justify-content:center;cursor:pointer;padding:0;display:flex;transition:background .2s}
+.appearance:hover,.site-menu:hover{background:white}.appearance svg,.site-menu svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.site-menu,[hidden],.appearance .sun-icon,html[data-theme=dark] .moon-icon{display:none!important}
+html[data-theme=dark] .appearance .sun-icon{display:block!important}
+html[data-theme=dark] :is(.appearance,.site-menu){border-color:#ffffff28;color:#f5f6f8;background:#ffffff0d}html[data-theme=dark] :is(.appearance,.site-menu):hover{background:#ffffff23}
+html[data-theme=dark] :is(.brand,.identity,.booking-top)>img{filter:invert(1)}
+#booking-dialog{color-scheme:light}html[data-theme=dark] #booking-dialog{background:#15181d;border-color:#ffffff35}
+html[data-theme=dark] #booking-dialog .booking-top{background:#171a20;border-color:#34383f}html[data-theme=dark] #booking-dialog #booking-title{color:white}html[data-theme=dark] #booking-dialog .booking-name{color:#bfc5cf}
+html[data-theme=dark] #booking-dialog .booking-close{background:#292d34;border-color:#ffffff40;color:white}
+.appearance:focus-visible,.site-menu:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+header .appearance{margin-left:auto}header .identity{white-space:nowrap;min-width:0}header .book{flex:none}.intro>*{min-width:0}.panel{padding:clamp(20px,2.4vw,32px)}.panel a{padding:5px 0}.item p{overflow-wrap:anywhere}h1,h2{overflow-wrap:break-word}footer nav a{padding-block:5px}
+@media(min-width:761px) and (max-width:960px){.reading{grid-template-columns:minmax(0,1fr) 278px;gap:4%}.panel{padding:21px}.intro{grid-template-columns:minmax(0,1fr) 210px;gap:5%}}
+@media(max-width:425px){header{padding:16px 0;gap:8px}header .identity{gap:6px;font-size:14px}header .identity img{width:32px;height:32px}.book{padding:10px 14px;font-size:14px}header .appearance{width:40px;height:40px}.ctas{gap:12px}.item{padding-block:20px}}
+@media(max-width:365px){header .identity{font-size:0;gap:0}header .identity img{width:39px;height:39px}.book{padding:10px 12px}.ctas{font-size:14px}h1{font-size:36px}}
+[data-theme=dark] body{color:#f2f4f7;background:#111318}[data-theme=dark] p{color:#c1c7d0}[data-theme=dark] :is(.kicker,small){color:#b3bbc8}[data-theme=dark] :is(header,footer,.item){border-color:#363a42}
+[data-theme=dark] .panel{background:linear-gradient(145deg,#262b35,#171a21);border:1px solid #ffffff1e}[data-theme=dark] .book{background:#f2f4f7;color:#131519}[data-theme=dark] .book:hover{background:#d2dae6}[data-theme=dark] nav a:hover,[data-theme=dark] .ctas a:not(.book):hover{color:white}</style></head><body><header><a class="identity" href="/" aria-label="Rakibul Hasan, home"><img src="/signature.svg" width="40" height="40" alt="">Rakibul Hasan</a><button type="button" class="appearance" aria-label="Switch color theme" hidden><svg class="moon-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.9 13.1A9 9 0 0 1 10.9 3.1a9 9 0 1 0 10 10Z"/></svg><svg class="sun-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"/></svg></button><a class="book" href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" data-booking aria-haspopup="dialog" aria-controls="booking-dialog">Book Now</a></header>
 <main><div class="intro"><div><div class="kicker"><a href="/">Portfolio</a> / Services</div><h1>AI automation expert</h1><p>I’m Rakibul Hasan, also known as Rakib. At GHL Prime, I connect your inbox, CRM and calendar so your team can act on new enquiries without copying information between apps.</p><div class="ctas"><a class="book" href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" data-booking aria-haspopup="dialog" aria-controls="booking-dialog">Book Now</a><a href="https://wa.me/8801822276253">WhatsApp</a><a href="mailto:rakibul@ghlprime.com">Email</a></div></div><div class="portrait"><img src="/rakibul-hasan.jpg" width="820" height="946" alt="Rakibul Hasan, Lead Automation Engineer at GHL Prime"></div></div>
 <div class="reading"><article><section class="item"><h2>From an inbox to an assigned lead</h2><p>Imagine a prospect emails a project brief with a preferred date but no phone number. An n8n workflow can ask GPT or Claude to extract the service, location and date. It checks the CRM for a match, saves the original message and flags the missing number. Your team gets one task, not a duplicate contact and a second sales sequence.</p></section>
 <section class="item"><h2>Which parts need AI?</h2><p>Use rules for clear decisions: whether the lead has opted out, whether a calendar slot is free and who owns the account. Use a model for unstructured work, such as summarising a long conversation. If a model cannot identify a service or reads conflicting dates, the workflow can route the message to a person.</p></section>

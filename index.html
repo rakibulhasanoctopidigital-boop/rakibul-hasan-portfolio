@@ -7,12 +7,37 @@
 <meta name="description" content="Rakibul Hasan (Rakib), Lead Automation Engineer at GHL Prime. AI agents, GoHighLevel CRM and n8n workflows for US, UK and Australian clients. Book a call."><meta name="author" content="Rakibul Hasan">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
 <link rel="canonical" href="https://rakibul-hasan-portfolio-amber.vercel.app/">
-<link rel="icon" href="/favicon.ico?v=signature1" sizes="16x16 32x32 48x48 64x64"><link rel="icon" href="/favicon-96.png?v=signature1" sizes="96x96" type="image/png"><link rel="icon" href="/favicon.svg?v=signature1" type="image/svg+xml" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=signature1">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#f1f3f5">
+<link id="signature-icon" rel="icon" type="image/png" sizes="96x96" href="/signature-light.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=signature1">
+<script>
+(()=>{
+const root=document.documentElement,system=matchMedia('(prefers-color-scheme: dark)'),key='rakibul:theme';let button;
+function readTheme(){let saved;try{saved=localStorage.getItem(key)}catch{}return ['light','dark'].includes(saved)?saved:system.matches?'dark':'light'}
+function setTheme(mode){const dark=mode==='dark';root.dataset.theme=mode;root.style.colorScheme=mode;
+ document.querySelector('meta[name="theme-color"]').content=dark?'#101216':'#f1f3f5';
+ const fav=document.getElementById('signature-icon');fav.href='/signature-'+mode+'.png';
+ if(button){button.title=dark?'Switch to light mode':'Switch to dark mode';button.setAttribute('aria-label',button.title)}
+}
+setTheme(readTheme());system.addEventListener('change',()=>setTheme(readTheme()));
+window.addEventListener('storage',e=>{if(e.key===key)setTheme(readTheme())});
+window.addEventListener('pageshow',()=>setTheme(readTheme()));
+document.addEventListener('DOMContentLoaded',()=>{
+ button=document.querySelector('.appearance');button.hidden=false;setTheme(readTheme());
+ button.addEventListener('click',()=>{const mode=root.dataset.theme==='dark'?'light':'dark';try{if((mode==='dark')===system.matches)localStorage.removeItem(key);else localStorage.setItem(key,mode)}catch{}setTheme(mode)});
+ const trigger=document.querySelector('.site-menu');if(!trigger)return;trigger.hidden=false;const nav=trigger.closest('nav');
+ function toggle(open){nav.classList.toggle('expanded',open);trigger.setAttribute('aria-expanded',String(open));trigger.setAttribute('aria-label',open?'Close navigation':'Open navigation')}
+ trigger.addEventListener('click',()=>toggle(!nav.classList.contains('expanded')));
+ document.addEventListener('click',e=>{if(!trigger.contains(e.target))toggle(false)});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('expanded')){toggle(false);trigger.focus()}});
+ nav.addEventListener('focusout',e=>{if(!nav.contains(e.relatedTarget))toggle(false)});
+ matchMedia('(max-width:900px)').addEventListener('change',()=>toggle(false));
+});})();
+</script>
 <meta property="og:type" content="profile"><meta property="og:site_name" content="Rakibul Hasan"><meta property="og:url" content="https://rakibul-hasan-portfolio-amber.vercel.app/">
 <meta property="og:title" content="Rakibul Hasan | AI Automation Expert &amp; GoHighLevel Expert"><meta property="og:description" content="Rakibul Hasan (Rakib), Lead Automation Engineer at GHL Prime. AI agents, GoHighLevel CRM and n8n workflows for US, UK and Australian clients. Book a call."><meta property="og:image" content="https://rakibul-hasan-portfolio-amber.vercel.app/rakibul-hasan-automation.jpg?v=signature1"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Rakibul Hasan, Lead Automation Engineer at GHL Prime">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Rakibul Hasan | AI Automation Expert &amp; GoHighLevel Expert"><meta name="twitter:description" content="Rakibul Hasan (Rakib), Lead Automation Engineer at GHL Prime. AI agents, GoHighLevel CRM and n8n workflows for US, UK and Australian clients. Book a call."><meta name="twitter:image" content="https://rakibul-hasan-portfolio-amber.vercel.app/rakibul-hasan-automation.jpg?v=signature1"><meta name="twitter:image:alt" content="Rakibul Hasan at GHL Prime">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://rakibul-hasan-portfolio-amber.vercel.app/#site","url":"https://rakibul-hasan-portfolio-amber.vercel.app/","name":"Rakibul Hasan","alternateName":"Rakib","publisher":{"@id":"https://rakibul-hasan-portfolio-amber.vercel.app/#rakibul-hasan"}},{"@type":"Person","@id":"https://rakibul-hasan-portfolio-amber.vercel.app/#rakibul-hasan","name":"Rakibul Hasan","alternateName":"Rakib","jobTitle":"Lead Automation Engineer","worksFor":{"@type":"Organization","name":"GHL Prime","url":"https://ghlprime.com/"},"url":"https://rakibul-hasan-portfolio-amber.vercel.app/","image":{"@type":"ImageObject","url":"https://rakibul-hasan-portfolio-amber.vercel.app/rakibul-hasan.jpg","width":820,"height":946,"caption":"Rakibul Hasan, Lead Automation Engineer at GHL Prime"},"email":"rakibul@ghlprime.com","telephone":"+8801822276253","contactPoint":{"@type":"ContactPoint","contactType":"Project enquiries","telephone":"+8801822276253","email":"rakibul@ghlprime.com","url":"https://wa.me/8801822276253","areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"United Kingdom"},{"@type":"Country","name":"Australia"}]},"knowsAbout":["AI automation","GoHighLevel","n8n","Make","Zapier","GPT","Claude","Voice AI","Machine learning"],"potentialAction":[{"@type":"ScheduleAction","name":"Book a call with Rakibul Hasan","target":"https://team.ghlprime.com/widget/bookings/ghl-prime-support"},{"@type":"CommunicateAction","name":"WhatsApp Rakibul Hasan","target":"https://wa.me/8801822276253"}]},{"@type":"ProfilePage","@id":"https://rakibul-hasan-portfolio-amber.vercel.app/#page","url":"https://rakibul-hasan-portfolio-amber.vercel.app/","name":"Rakibul Hasan | AI Automation Expert & GoHighLevel Expert","description":"Rakibul Hasan (Rakib), Lead Automation Engineer at GHL Prime. AI agents, GoHighLevel CRM and n8n workflows for US, UK and Australian clients. Book a call.","inLanguage":"en","isPartOf":{"@id":"https://rakibul-hasan-portfolio-amber.vercel.app/#site"},"author":{"@id":"https://rakibul-hasan-portfolio-amber.vercel.app/#rakibul-hasan"},"mainEntity":{"@id":"https://rakibul-hasan-portfolio-amber.vercel.app/#rakibul-hasan"}}]}</script>
-<meta name="theme-color" content="#eceef0">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -334,7 +359,64 @@ html:has(#booking-dialog[open]),body:has(#booking-dialog[open]){overflow:hidden;
 @media(max-width:680px),(max-height:520px){#booking-dialog{width:100%;height:100vh;height:100dvh;border:none;border-radius:0}#booking-dialog .booking-top{padding:calc(10px + env(safe-area-inset-top)) 14px 10px;gap:10px}#booking-dialog #booking-title{font-size:17px}#booking-dialog .booking-name{font-size:12px}#booking-dialog .booking-top img{width:34px;height:34px}}
 @media(prefers-reduced-motion:reduce){#booking-dialog[open],#booking-dialog .booking-wait:before{animation:none}}
 </style>
-</head>
+<style id="device-styles">
+.appearance,.site-menu{border:1px solid #15192222;background:#fff9;color:#17191d;border-radius:50%;width:42px;height:42px;flex:none;align-items:center;justify-content:center;cursor:pointer;padding:0;display:flex;transition:background .2s}
+.appearance:hover,.site-menu:hover{background:white}.appearance svg,.site-menu svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.site-menu,[hidden],.appearance .sun-icon,html[data-theme=dark] .moon-icon{display:none!important}
+html[data-theme=dark] .appearance .sun-icon{display:block!important}
+html[data-theme=dark] :is(.appearance,.site-menu){border-color:#ffffff28;color:#f5f6f8;background:#ffffff0d}html[data-theme=dark] :is(.appearance,.site-menu):hover{background:#ffffff23}
+html[data-theme=dark] :is(.brand,.identity,.booking-top)>img{filter:invert(1)}
+#booking-dialog{color-scheme:light}html[data-theme=dark] #booking-dialog{background:#15181d;border-color:#ffffff35}
+html[data-theme=dark] #booking-dialog .booking-top{background:#171a20;border-color:#34383f}html[data-theme=dark] #booking-dialog #booking-title{color:white}html[data-theme=dark] #booking-dialog .booking-name{color:#bfc5cf}
+html[data-theme=dark] #booking-dialog .booking-close{background:#292d34;border-color:#ffffff40;color:white}
+.appearance:focus-visible,.site-menu:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+:root{--g4:#505862;--g3:#59616a}
+nav.top{width:min(950px,calc(100% - 28px));top:max(12px,env(safe-area-inset-top));gap:9px}
+nav.top .btn,.brand{white-space:nowrap;flex:none}nav.top ul{margin-inline:auto}nav.top ul a{padding:10px 12px;font-weight:500}.site-menu{display:none!important}
+.wrap{width:min(1240px,92%)}.status i{flex:none}.hero-grid>*{min-width:0}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.3vw,38px);max-width:570px}.stat>span{max-width:160px}.stat b span{color:inherit}.stats .stat>span{color:var(--g4)}
+.portrait-wrap{width:min(410px,88%)}.chip.c1{left:-9%}.chip.c2{right:-8%}.chip.c3{left:-6%}
+.typed{min-height:3.2em}.hero-cta{margin-top:18px}.stat b{font-size:clamp(32px,3.6vw,50px)}.portrait .frame{isolation:isolate}.chip{gap:7px;font-size:12px;padding:9px 12px}.chip .lg{--s:26px}
+.fact .v{margin-top:23px}.fact .icn{right:15px;top:13px;width:34px;height:34px}.fact .k{font-size:11px;letter-spacing:.1em}.fact{padding:22px}.c-card b{word-break:normal;overflow-wrap:anywhere}.c-card{gap:14px;padding:22px}.c-card .ic{width:48px;height:48px}.c-card .arr{flex:none}.c-card small,#tools .eyebrow,#contact .eyebrow,.tool p{color:#b5bdc8}.tool .lvl{color:#e4e6eb}.step p,.proj p,.exp p,.lead{font-weight:400}
+section[id]:not(#hero){scroll-margin-top:75px!important}#tools .face,.fact .icn,.step.in .dot,.role .tag,.proj .foot .go,.btn,.ico.wa{--ink:#101217}
+@media(max-width:1330px){.rail{display:none}.chip{--z:0px!important}.chip.c1,.chip.c3{left:-6%}.chip.c2{right:-6%}.portrait-wrap{width:min(410px,89%)}.stats{margin-top:38px}.hero-grid{gap:clamp(25px,3.3vw,46px)}}
+@media(min-width:901px) and (max-width:1130px){#hero{padding:118px 0 74px}.hero-grid{grid-template-columns:minmax(0,1.16fr) minmax(0,1fr)}.chip{font-size:11px;padding:7px 10px}.chip small{font-size:9px}.chip .lg{--s:21px}.chip.c2{top:53%}.role{font-size:19px}.role .tag{font-size:11px}.about-grid{gap:35px}.fact{padding:20px 16px}.fact .v{font-size:24px}.stat>span{font-size:12px}.scroll{display:none}.facts{gap:12px}}
+@media(max-width:900px){nav.top{padding:7px 8px 7px 15px;gap:7px}nav.top .brand{margin-right:auto}nav.top ul{display:none;position:absolute;top:calc(100% + 9px);right:3px;padding:9px;border:1px solid #191b2024;border-radius:20px;width:min(254px,92%);background:#fafbfc;box-shadow:0 15px 40px #161a232e;max-height:calc(100dvh - 94px);overflow:auto}nav.top.expanded ul{display:block}nav.top ul a{font-size:15px;border-radius:12px;padding:11px 14px}nav.top .site-menu:not([hidden]){display:flex!important}nav.top .brand{font-size:16px}.wrap{width:min(92%,720px)}.hero-grid{gap:30px;justify-items:center}.hero-grid>div:first-child{text-align:center;width:100%}.role,.hero-cta{justify-content:center}.stats{margin-inline:auto;text-align:left}.portrait-wrap{width:min(285px,65%);margin-bottom:12px}.chip.c1,.chip.c3{left:-16%}.chip.c2{right:-16%;top:54%}#hero{padding:110px 0 65px;min-height:auto}h1.name{font-size:clamp(62px,12.6vw,92px);margin:19px 0 12px}.typed{margin-top:15px}.about-grid{gap:32px}.tool-flow{max-width:500px}section,#tools,#contact{padding-block:80px}.sec-head{margin-bottom:38px;gap:12px}.facts{gap:14px}.exp .logos{margin:18px 0}.portrait .corner{width:16px;height:16px}.c-grid{max-width:615px;grid-template-columns:1fr}.c-card{gap:16px;padding:18px 22px}.c-card .arr{margin-left:auto}#contact .foot{margin-top:54px}.hero-cta .btn.xl{--h:58px;font-size:18px;padding-left:25px}.hero-cta .btn .ar{width:35px;height:35px}}
+@media(min-width:601px) and (max-width:900px){.hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px}.hero-grid>div:first-child{text-align:left}.portrait-wrap{order:0;width:87%;margin:0}.role,.hero-cta{justify-content:flex-start}.role{font-size:18px}.role .tag{font-size:10px}.chip{padding:6px 8px;gap:5px;font-size:11px}.chip small{font-size:8px}.chip .lg{--s:20px}.chip.c1,.chip.c3{left:-6%}.chip.c2{right:-7%;top:62%}.chip.c1{top:2%}.chip.c3{bottom:1%}.stats{gap:10px}.stat b{font-size:30px}.stat>span{font-size:11px}.status{font-size:11px;line-height:1.35}.hero-cta{gap:10px}.hero-cta .btn.xl{--h:50px;padding:0 8px 0 18px;font-size:16px}.hero-cta .ico{width:45px;height:45px}h1.name{font-size:11vw}.contact-mini{gap:8px}.typed{font-size:13px}.portrait .corner{display:none}}
+@media(max-width:600px){.wrap{width:calc(100% - 36px)}nav.top{width:calc(100% - 22px);top:9px}.portrait-wrap{width:min(246px,64vw)}.portrait .corner{display:none}.portrait .ring{inset:-7px;border-radius:39px}.portrait .frame{border-radius:32px}.chip{font-size:11px;padding:7px 9px;border-radius:12px;gap:5px}.chip .lg{--s:20px}.chip small{display:none}.chip.c1{top:4%;left:-13%}.chip.c2{top:64%;right:-14%}.chip.c3{bottom:3%;left:-13%}.hero-grid{gap:17px}#hero{padding:95px 0 52px}.status{font-size:11px;padding:7px 10px;gap:8px;line-height:1.3}.role{margin-top:14px;gap:7px;flex-direction:column;font-size:17px}.role .tag{font-size:10.5px;padding:5px 9px}h1.name{font-size:clamp(48px,14.6vw,78px);margin-top:15px}.typed{font-size:13px;line-height:1.45;min-height:2.9em;margin-top:12px}.hero-cta{gap:12px;margin-top:13px}.hero-cta .btn.xl{--h:51px;font-size:16px;padding:0 8px 0 19px;gap:9px}.hero-cta .ico{width:46px;height:46px}.hero-cta .contact-mini{gap:8px}.stats{gap:12px;margin-top:32px}.stat b{font-size:clamp(26px,7.6vw,34px)}.stat>span{font-size:11.5px;overflow-wrap:break-word}.facts{grid-template-columns:1fr}.fact{padding:20px 22px}.fact .v{margin-top:13px}.fact .icn{top:16px;right:18px}.exp{min-height:0;padding:23px}.proj .body{padding:14px 22px 23px}.c-card{padding:16px 14px;gap:12px}.c-card .ic{width:42px;height:42px;border-radius:13px}.c-card b{font-size:clamp(15px,4.3vw,18px)}.c-card .arr{width:17px}.big-cta{margin:30px 0 40px}section,#tools,#contact{padding-block:59px}.about-text p{font-size:16px}.flow{gap:27px}.step .dot{width:58px;height:58px;margin-bottom:14px;border-radius:18px}}
+@media(max-width:485px){nav.top{gap:5px;padding:6px 6px 6px 10px}nav.top .brand{font-size:14px;gap:6px}nav.top .brand img{width:29px;height:29px}nav.top .btn.sm{--h:40px;padding:0 14px;font-size:13px}nav.top .ar{display:none}.appearance,.site-menu{width:40px;height:40px}}
+@media(max-width:392px){nav.top .brand{font-size:0;gap:0}nav.top .brand img{width:35px;height:35px}nav.top .btn.sm{padding:0 17px}nav.top{gap:8px}.c-card .arr{display:none}.stats{gap:8px}.stat>span{font-size:11px}.chip{font-size:10px}.role .tag{font-size:10px}}
+@media(max-width:350px){.c-card{gap:9px;padding:15px 10px}.status{font-size:10px}.stat>span{font-size:10.5px}.hero-cta .ico{width:43px;height:43px}.hero-cta{gap:9px}.chip{padding:6px}.chip.c2{right:-13%}}
+@media(max-height:520px) and (orientation:landscape){nav.top{position:absolute}#hero{padding-top:100px}.portrait-wrap{max-width:230px}}
+html[data-theme=dark]{--ink:#f6f7f9;--ink2:#d4dae3;--g3:#a6aeb9;--g4:#bbc3cf;--bg:#101216;--bg2:#15171b;background:#101216}
+[data-theme=dark] body{background:radial-gradient(ellipse at 77% 15%,#242832 0,transparent 50%),linear-gradient(150deg,#15171b,#0e1014);background-attachment:fixed;color:#f6f7f9}
+[data-theme=dark] .gridbg{filter:invert(1);opacity:.38}[data-theme=dark] nav.top{background:#16191feb;border-color:#ffffff24;box-shadow:0 14px 36px #0004,inset 0 1px 0 #ffffff14}
+[data-theme=dark] nav.top ul a:is(:hover,.on){background:#ffffff12;color:white}
+@media(max-width:900px){[data-theme=dark] nav.top ul{background:#1d2026;border-color:#ffffff25;box-shadow:0 20px 36px #0008}}
+[data-theme=dark] .status,[data-theme=dark] .ico,[data-theme=dark] .rail .ico{background:#242831e8;color:white;border-color:#ffffff29}
+[data-theme=dark] .hero-cta .btn,[data-theme=dark] nav.top .btn,[data-theme=dark] .rail .ico.wa,[data-theme=dark] .ico:hover,[data-theme=dark] .role .tag,[data-theme=dark] .proj .go{background:#f4f6f8;color:#111318}
+[data-theme=dark] .hero-cta .ar,[data-theme=dark] nav.top .ar{background:#14161a;color:white}
+[data-theme=dark] .chip{background:#171a20ed;color:white;border-color:#ffffff30}[data-theme=dark] .chip .lg,[data-theme=dark] .mq .lg{filter:grayscale(1) brightness(0) invert(1)}[data-theme=dark] .chip small{color:#c6ccd6}
+[data-theme=dark] .portrait .ring{border-color:#ffffff36}[data-theme=dark] .corner{border-color:#cfd4dc}
+[data-theme=dark] h1.name .ln:nth-child(2) .ch,[data-theme=dark] h2.title em{background:linear-gradient(#fcfcfd 8%,#9ca7b6 100%);background-clip:text;-webkit-background-clip:text;color:transparent}
+[data-theme=dark] .marquee{background:#16191da8;border-color:#ffffff18}[data-theme=dark] .tool-flow:before{background:radial-gradient(ellipse,#474f5e4a,transparent 72%)}[data-theme=dark] .tool-flow text{fill:#dce1e9}[data-theme=dark] .tool-flow svg>g[stroke]{stroke:#758292}
+[data-theme=dark] .card{background:linear-gradient(135deg,#24272e,#171a20);border-color:#ffffff1f;box-shadow:inset 0 1px 0 #ffffff09,0 18px 35px -20px #0008}
+[data-theme=dark] .card:before{background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),#ffffff0d,transparent 65%)}[data-theme=dark] .card:after{display:none}
+[data-theme=dark] .tg{background:#ffffff09;border-color:#ffffff26}[data-theme=dark] .fact .icn,[data-theme=dark] .step .dot{background:#333841;color:white}[data-theme=dark] .step.in .dot{background:#e9edf2;color:#101216}
+[data-theme=dark] .proj .foot{border-color:#ffffff1c}[data-theme=dark] .flow .line{background:#ffffff24}[data-theme=dark] .c-card .ic,[data-theme=dark] #contact .btn{color:#101216}[data-theme=dark] #contact .btn .ar{background:#101216}
+[data-theme=dark] .tool{color:#f8f9fc}[data-theme=dark] .face{color:#11141a}[data-theme=dark] ::selection{background:#dce5f4;color:#17191c}
+@media(max-width:900px){body,[data-theme=dark] body{background-attachment:scroll}}
+
+#tools .orbit{margin:12px 0 58px;top:-15px}
+@media(max-width:980px){#tools .orbit{top:-28px;transform:scale(.86);height:350px;margin:12px 0 44px}}
+@media(max-width:760px){#tools .orbit{top:-27px;transform:scale(.71);height:310px;margin:10px 0 27px}}
+@media(max-width:560px){#tools .orbit{top:-21px;transform:scale(.54);height:247px;margin:10px 0 24px}}
+@media(max-width:380px){#tools .orbit{transform:scale(.46);height:227px}}
+@media(min-width:601px) and (max-width:720px){.chip.c1{top:-6%}.chip.c3{bottom:-3%}.chip.c2{top:61%}.chip small{display:none}}
+@media(hover:none){.card,.tool,.portrait{transform:none!important}.btn{transform:none!important}}
+@media(prefers-reduced-motion:reduce){.orbit,.marquee,.scroll{display:none!important}.tool-grid{margin-top:28px}}
+</style></head>
 <body>
 <div id="progress"></div>
 
@@ -345,11 +427,11 @@ html:has(#booking-dialog[open]),body:has(#booking-dialog[open]){overflow:hidden;
 <div class="gridbg"></div>
 
 <nav class="top">
-  <a href="#hero" class="brand"><img src="/signature.svg" width="36" height="36" alt="">Rakibul Hasan</a>
-  <ul>
+  <a href="#hero" class="brand" aria-label="Rakibul Hasan, home"><img src="/signature.svg" width="36" height="36" alt="">Rakibul Hasan</a>
+  <button type="button" hidden class="site-menu" aria-expanded="false" aria-controls="section-links" aria-label="Open navigation"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button><ul id="section-links">
     <li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#tools">Stack</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
   </ul>
-  <a class="btn sm" data-mag href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" data-booking aria-haspopup="dialog" aria-controls="booking-dialog">Book Now<span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  <button type="button" class="appearance" aria-label="Switch color theme" hidden><svg class="moon-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.9 13.1A9 9 0 0 1 10.9 3.1a9 9 0 1 0 10 10Z"/></svg><svg class="sun-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.5 1.5m11.2 11.2 1.5 1.5M4.9 19.1l1.5-1.5M17.6 6.4l1.5-1.5"/></svg></button><a class="btn sm" data-mag href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" data-booking aria-haspopup="dialog" aria-controls="booking-dialog">Book Now<span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </nav>
 
 <main>
