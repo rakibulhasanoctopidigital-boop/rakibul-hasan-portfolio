@@ -145,6 +145,7 @@ body.ready h1.name .ch{animation-play-state:running}
 h1.name .ln:nth-child(2) .ch{background:linear-gradient(180deg,#0b0b0c 10%,#8b9197 110%);-webkit-background-clip:text;background-clip:text;color:transparent}
 @keyframes chIn{to{opacity:1;transform:none}}
 .role{font-family:var(--display);font-size:clamp(18px,2.2vw,28px);font-weight:500;letter-spacing:-.02em;margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.role .company-link{white-space:nowrap;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);transition:text-decoration-color .2s}.role .company-link:is(:hover,:focus-visible){text-decoration-color:currentColor}
 .role .tag{font-family:var(--mono);font-size:12px;letter-spacing:.08em;padding:6px 12px;border-radius:8px;background:var(--ink);color:#fff;text-transform:uppercase}
 .typed{font-family:var(--mono);font-size:clamp(14px,1.4vw,17px);color:var(--g4);margin-top:20px;min-height:28px}
 .typed b{color:var(--ink);font-weight:500}
@@ -441,7 +442,7 @@ html[data-theme=dark]{--ink:#f6f7f9;--ink2:#d4dae3;--g3:#a6aeb9;--g4:#bbc3cf;--b
     <div>
       <div class="status rv"><i></i>AI Automation Expert · GoHighLevel (GHL) Expert</div>
       <h1 class="name" id="name" aria-label="Rakibul Hasan"><span class="ln">Rakibul</span><span class="ln">Hasan</span></h1>
-      <div class="role rv" style="--d:.2s"><span class="tag">Lead Automation Engineer</span><span>@ GHL Prime</span></div>
+      <div class="role rv" style="--d:.2s"><span class="tag">Lead Automation Engineer</span><a class="company-link" href="https://ghlprime.com/" target="_blank" rel="noopener noreferrer">@ GHL Prime</a></div>
       <div class="typed rv" style="--d:.3s">I build <b id="typed"></b><span class="caret"></span></div>
       <div class="hero-cta rv" style="--d:.4s">
         <a class="btn xl" data-mag href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" data-booking aria-haspopup="dialog" aria-controls="booking-dialog"><span class="pulse"></span>Book Now<span class="ar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
