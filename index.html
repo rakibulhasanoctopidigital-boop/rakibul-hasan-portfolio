@@ -574,15 +574,15 @@ const roles=['AI agents that work 24/7','GoHighLevel systems that scale','n8n, M
  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
  function enter(){overlay.classList.add('done');document.body.classList.add('ready');startReveal();setTimeout(()=>{overlay.remove();startScene()},reduced?0:680)}
  if(reduced){enter();return}
- let start;
- function progress(now){
-  if(start===undefined)start=now;
+ const start=performance.now();
+ function progress(){
+  const now=performance.now();
   const p=Math.min(100,Math.round((now-start)/24));
   bar.style.width=p+'%';pc.textContent=p;
   status.textContent=p<34?'Waking up AI pets':p<68?'Loading the toolkit':p<100?'Starting portfolio':'Ready';
-  if(p<100)requestAnimationFrame(progress);else setTimeout(enter,120);
+  if(p<100)setTimeout(progress,32);else setTimeout(enter,120);
  }
- requestAnimationFrame(progress);
+ progress();
 })();
 
 /* reveal */
