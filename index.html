@@ -315,6 +315,23 @@ footer.foot{margin-top:100px;padding-top:28px;border-top:1px solid rgba(255,255,
 
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.rv{opacity:1;translate:none;filter:none}h1.name .ch{opacity:1;transform:none}}
 .bottom-links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 26px;font:500 14px/1.6 var(--body);color:#c1c5cc}.bottom-links a:hover{text-decoration:underline;text-underline-offset:4px}footer.foot{align-items:center;color:#a9afb8;text-align:left;justify-content:space-between}.stat span{color:#525961}a:focus-visible{outline:3px solid #8a9bb7;outline-offset:5px}.role .tag{white-space:normal}.portrait img{max-width:100%}@media(max-width:620px){footer.foot{justify-content:center}.bottom-links{gap:12px 18px}.status{font-size:12px}nav.top .brand{font-size:15px;gap:7px}nav.top{padding-left:12px}nav.top .btn.sm{padding-left:12px;gap:5px}.hero-cta{gap:12px}.hero-cta .btn.xl{font-size:17px;padding-left:22px;--h:60px}.hero-cta .btn.xl .ar{height:35px;width:35px}}</style><noscript><style>#loader,.marquee,.orbit,.typed,.stage,.scroll{display:none!important}.rv{opacity:1;translate:none;filter:none}.about-grid{grid-template-columns:1fr}.name .ln{opacity:1}.chip{display:none}</style></noscript>
+<style>
+html:has(#booking-dialog[open]),body:has(#booking-dialog[open]){overflow:hidden;overscroll-behavior:none}
+#booking-dialog{box-sizing:border-box;position:fixed;inset:0;margin:auto;padding:0;border:1px solid #ffffff47;border-radius:24px;width:min(1120px,94vw);max-width:none;height:min(890px,92vh);height:min(890px,92dvh);max-height:none;background:#fff;color:#14151a;overflow:hidden;box-shadow:0 32px 120px #0007;font-family:var(--body,Arial,sans-serif)}
+#booking-dialog[open]{display:flex;flex-direction:column;animation:booking-enter .25s ease-out}
+#booking-dialog::backdrop{background:#04060ab8;backdrop-filter:blur(7px)}
+@keyframes booking-enter{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+#booking-dialog .booking-top{display:flex;align-items:center;gap:13px;flex:none;padding:12px 18px 12px 22px;border-bottom:1px solid #e2e4e7;background:#fafafa}
+#booking-dialog .booking-top img{width:38px;height:38px;border-radius:12px;flex:none}
+#booking-dialog #booking-title{font:600 19px/1.25 var(--display,Arial,sans-serif);color:#111318;letter-spacing:-.025em;margin:0}
+#booking-dialog .booking-name{color:#595e65;font:400 13px/1.4 var(--body,Arial,sans-serif);margin-top:2px}
+#booking-dialog .booking-close{display:grid;place-items:center;flex:none;margin-left:auto;border:1px solid #d9dce0;border-radius:50%;background:#fff;color:#16181c;width:42px;height:42px;cursor:pointer;transition:background .2s,color .2s}
+#booking-dialog .booking-close:hover{background:#101114;color:white}#booking-dialog .booking-close:focus-visible{outline:2px solid #646b75;outline-offset:3px}
+#booking-dialog .booking-pane{position:relative;flex:1;min-height:0;background:#fff}#booking-dialog iframe{position:absolute;inset:0;width:100%;height:100%;border:none;display:block;background:#fff;opacity:0}#booking-dialog iframe.loaded{opacity:1}
+#booking-dialog .booking-wait{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;color:#565b64;font-size:15px}#booking-dialog .booking-wait[hidden]{display:none}#booking-dialog .booking-wait:before{content:'';border:3px solid #e1e3e8;border-top-color:#111;border-radius:50%;width:26px;height:26px;animation:booking-spin .85s linear infinite}@keyframes booking-spin{to{transform:rotate(360deg)}}
+@media(max-width:680px),(max-height:520px){#booking-dialog{width:100%;height:100vh;height:100dvh;border:none;border-radius:0}#booking-dialog .booking-top{padding:calc(10px + env(safe-area-inset-top)) 14px 10px;gap:10px}#booking-dialog #booking-title{font-size:17px}#booking-dialog .booking-name{font-size:12px}#booking-dialog .booking-top img{width:34px;height:34px}}
+@media(prefers-reduced-motion:reduce){#booking-dialog[open],#booking-dialog .booking-wait:before{animation:none}}
+</style>
 </head>
 <body>
 <div id="progress"></div>
@@ -331,7 +348,7 @@ footer.foot{margin-top:100px;padding-top:28px;border-top:1px solid rgba(255,255,
   <ul>
     <li><a href="#about">About</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#tools">Stack</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
   </ul>
-  <a class="btn sm" data-mag href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" target="_blank" rel="noopener">Book Now<span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+  <a class="btn sm" data-mag href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" data-booking aria-haspopup="dialog" aria-controls="booking-dialog">Book Now<span class="ar"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
 </nav>
 
 <main>
@@ -344,7 +361,7 @@ footer.foot{margin-top:100px;padding-top:28px;border-top:1px solid rgba(255,255,
       <div class="role rv" style="--d:.2s"><span class="tag">Lead Automation Engineer</span><span>@ GHL Prime</span></div>
       <div class="typed rv" style="--d:.3s">I build <b id="typed"></b><span class="caret"></span></div>
       <div class="hero-cta rv" style="--d:.4s">
-        <a class="btn xl" data-mag href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" target="_blank" rel="noopener"><span class="pulse"></span>Book Now<span class="ar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <a class="btn xl" data-mag href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" data-booking aria-haspopup="dialog" aria-controls="booking-dialog"><span class="pulse"></span>Book Now<span class="ar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
         <div class="contact-mini">
           <a class="ico" data-mag href="https://wa.me/8801822276253" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
           <a class="ico" data-mag href="mailto:rakibul@ghlprime.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="fill:none"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></a>
@@ -442,7 +459,7 @@ footer.foot{margin-top:100px;padding-top:28px;border-top:1px solid rgba(255,255,
     <h2 class="title rv" style="--d:.1s">Ready to automate <em>what slows you down?</em></h2>
     <p class="lead rv" style="--d:.15s">Pick a time and let's map your first automation together.</p>
     <div class="big-cta rv" style="--d:.2s">
-      <a class="btn xl" data-mag href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" target="_blank" rel="noopener"><span class="pulse"></span>Book Now<span class="ar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <a class="btn xl" data-mag href="https://team.ghlprime.com/widget/bookings/ghl-prime-support" data-booking aria-haspopup="dialog" aria-controls="booking-dialog"><span class="pulse"></span>Book Now<span class="ar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
     </div>
     <div class="c-grid">
       <a class="c-card rv" href="https://wa.me/8801822276253" target="_blank" rel="noopener" style="--d:.25s"><span class="ic"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span><div><small>WhatsApp</small><b>+880 1822-276253</b></div><svg class="arr" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
@@ -575,6 +592,21 @@ function startScene(){
   renderer.render(scene,camera);requestAnimationFrame(frame)}
  frame();
 }
+</script>
+<dialog id="booking-dialog" aria-labelledby="booking-title">
+<div class="booking-top"><img alt="" src="/favicon.svg" width="38" height="38"><div><h2 id="booking-title">Book a call</h2><div class="booking-name">Rakibul Hasan · GHL Prime</div></div><button class="booking-close" type="button" aria-label="Close booking calendar" autofocus><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<div class="booking-pane"><div class="booking-wait" role="status">Loading calendar…</div></div></dialog>
+<script>
+(()=>{
+const modal=document.getElementById('booking-dialog'),pane=modal.querySelector('.booking-pane'),wait=pane.querySelector('.booking-wait');let frame;
+if(typeof modal.showModal!=='function')return;
+function openBooking(e){e.preventDefault();if(modal.open)return;modal.showModal();if(frame)return;
+frame=document.createElement('iframe');frame.title='GHL Prime booking calendar';frame.referrerPolicy='strict-origin-when-cross-origin';frame.src=e.currentTarget.href;
+frame.addEventListener('load',()=>{wait.hidden=true;frame.classList.add('loaded')});pane.appendChild(frame)}
+document.querySelectorAll('[data-booking]').forEach(link=>link.addEventListener('click',openBooking));
+modal.querySelector('.booking-close').addEventListener('click',()=>modal.close());
+modal.addEventListener('click',e=>{if(e.target!==modal)return;const b=modal.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)modal.close()});
+})();
 </script>
 </body>
 </html>
