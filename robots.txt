@@ -14,4 +14,4 @@ User-agent: PerplexityBot
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://rakibul.ghlprime.com/sitemap.xml
+Sitemap: https://rakibul-hasan-portfolio-amber.vercel.app/sitemap.xml
